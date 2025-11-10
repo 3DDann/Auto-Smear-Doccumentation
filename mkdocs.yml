@@ -1,0 +1,34 @@
+site_name: AutoSmear Doccumentation
+site_url: https://docs.autosmear
+theme:
+  name: material
+  logo: assets/logo/logo.png
+  favicon: assets/logo/logo.ico
+  palette:
+    scheme: slate
+    primary: grey
+  features:
+    - navigation.expand
+
+nav:
+  - Home: index.md
+  - Addon:
+    - Installing the Addon: addon/addon_installation.md
+    - Using the Addon: addon/using_the_addon.md
+  - Geometry Nodes:
+    - Basic Smear Settings: geo_nodes/basic_smear.md
+    - Full Smear: 
+      - Simple Settings: geo_nodes/full_smear_simple.md
+      - Advanced Settings: geo_nodes/full_smear_advanced.md
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
+
+  - admonition
+  - pymdownx.details
+
+  - toc:
+      permalink: true
+      toc_depth: 2

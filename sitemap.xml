@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://docs.autosmear/</loc>
+         <lastmod>2025-11-10</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.autosmear/addon/addon_installation/</loc>
+         <lastmod>2025-11-10</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.autosmear/addon/using_the_addon/</loc>
+         <lastmod>2025-11-10</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.autosmear/geo_nodes/basic_smear/</loc>
+         <lastmod>2025-11-10</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.autosmear/geo_nodes/full_smear_advanced/</loc>
+         <lastmod>2025-11-10</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.autosmear/geo_nodes/full_smear_simple/</loc>
+         <lastmod>2025-11-10</lastmod>
+    </url>
+</urlset>
